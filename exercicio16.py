@@ -1,0 +1,6 @@
+salario = float(input('Digite o seu salário: '))
+aumento = int(input('Digite o valor do aumento: ')) 
+print(salario)
+print(aumento) 
+soma = salario + (salario * (aumento/100))
+print('Seu novo salario é R$%.2f' % soma)

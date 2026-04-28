@@ -1,0 +1,16 @@
+x = True 
+y = False 
+z = False 
+ # and so le quando ambas sao true 
+ # not inverte a ordem true vira false
+ # or tendo lado true ele vira true por completo
+print( x and y) 
+print(not x) 
+print( x and x)
+print(y and y)
+print(y or x)
+print(y and z)
+print(not y)
+print(x and z)
+ 
+print(  x == True and 24 > 21 )
